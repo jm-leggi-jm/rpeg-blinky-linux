@@ -1,0 +1,12 @@
+Not covered by the MIT licence
+
+The following come from RPEG Electronics' RPEGBlinky and remain the property
+of RPEG Electronics. They are included with the creator's permission and are
+not licensed to you under the MIT terms above:
+
+- data/Colors.ini
+- data/MameControls.csv.gz
+- the RPEG logo and the RPEGBlinky icon, wherever they appear, including the
+  marquee picture in rpegblinky/assets and screenshots
+
+"RPEG" and "RPEGBlinky" are names of RPEG Electronics.

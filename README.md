@@ -311,6 +311,6 @@ palette format are in [docs/protocol.md](docs/protocol.md) and [docs/palettes.md
 ## Licence
 
 The code written for this project is under the MIT licence; see
-[LICENSE](LICENSE). RPEG's files and artwork included here
+[LICENSE](LICENSE). As [NOTICE](NOTICE) sets out, RPEG's files and artwork included here
 (`data/Colors.ini`, `data/MameControls.csv.gz`, the RPEG logo and the
 RPEGBlinky icon) remain RPEG Electronics' and are not covered by it.
