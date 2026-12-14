@@ -1,0 +1,10 @@
+#!/bin/sh
+# Batocera user service. At boot it clears anything left over from a power cut
+# (a game that never "stopped") and shows the menu colors.
+HOME_DIR="${RPEGBLINKY_HOME:-/userdata/system/rpegblinky}"
+export RPEGBLINKY_HOME="$HOME_DIR"
+case "$1" in
+    start) "$HOME_DIR/rpegctl" event frontend-start >/dev/null 2>&1 & ;;
+    stop)  "$HOME_DIR/rpegctl" event frontend-stop >/dev/null 2>&1 ;;
+esac
+exit 0

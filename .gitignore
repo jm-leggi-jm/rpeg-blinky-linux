@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.pyc
+# RPEG's own download and its decompiled code are not part of this project
+vendor/
+analysis/
+# build zips go on the Releases page
+dist/
+# working material for one cabinet
+cards/
+docs/*.html
+docs/*.pdf
+docs/artifact-onepager/
+docs/build-timeline/
+docs/mockups/
+docs/editor-screens/
+/1

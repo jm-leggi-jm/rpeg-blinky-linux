@@ -1,0 +1,10 @@
+# Shown in Batocera's Pygame menu. Opens the RPEG Blinky color editor.
+import os
+import sys
+
+sys.path.insert(0, os.environ.get("RPEGBLINKY_APP", "/userdata/system/rpegblinky"))
+os.environ.setdefault("RPEGBLINKY_HOME", "/userdata/system/rpegblinky")
+
+from rpegblinky import app
+
+app.main()

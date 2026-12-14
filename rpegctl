@@ -1,0 +1,12 @@
+#!/usr/bin/env python3
+import os
+import sys
+
+here = os.path.dirname(os.path.realpath(__file__))
+if os.path.exists(os.path.join(here, ".installed")):
+    # Installed on the cabinet: use the same data folder as the hooks and the editor.
+    os.environ.setdefault("RPEGBLINKY_HOME", here)
+sys.path.insert(0, here)
+from rpegblinky.cli import main
+
+sys.exit(main())
